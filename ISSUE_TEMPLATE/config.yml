@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 Questions & Discussions
+  - name: Questions & Discussions
     url: https://github.com/orgs/Nazm-AI/discussions
     about: Ask questions, share ideas, and discuss with the community here.
-  - name: 🔒 Report a Security Vulnerability
+  - name: Report a Security Vulnerability
     url: https://github.com/Nazm-AI/.github/blob/main/SECURITY.md
     about: Please report security issues privately — do not open a public issue.
-  - name: 🌿 Open Hikmah
+  - name: Open Hikmah (live app)
     url: https://openhikmah.com
     about: Try the live app — explore the Quran knowledge graph.

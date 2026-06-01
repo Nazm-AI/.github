@@ -6,8 +6,8 @@ Nazm-AI takes the security of its software seriously. This policy applies to eve
 
 | Version | Supported |
 |---------|-----------|
-| `main` (latest) | ✅ |
-| Older branches / tags | ❌ — please upgrade |
+| `main` (latest) | Yes |
+| Older branches / tags | No — please upgrade |
 
 We develop on a rolling basis: fixes land on `main`. We do not backport security fixes to older branches.
 

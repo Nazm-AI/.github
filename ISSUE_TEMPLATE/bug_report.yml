@@ -1,4 +1,4 @@
-name: 🐛 Bug Report
+name: Bug Report
 description: Something is broken or behaving incorrectly
 title: "fix: "
 labels: ["bug"]
@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for taking the time to file a bug report!
 
-        ⚠️ **Security issue?** Please do **not** report it here. Follow our [security policy](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md) instead.
+        **Security issue?** Please do **not** report it here. Follow our [security policy](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md) instead.
 
         Before filing, please [search existing issues](https://github.com/search?q=org%3ANazm-AI&type=issues) to avoid duplicates.
 

@@ -22,32 +22,32 @@ In the classical Quranic sciences, *naẓm* (نَظْم) is the study of **coher
 
 ---
 
-## 🌿 Open Hikmah
+## Open Hikmah
 
 > **An AI-powered Quran knowledge graph.** Search any verse, drop it onto an infinite canvas, and let AI surface the connections — shared root words, thematic resonance, theological contrast. The Quran's internal architecture emerges as you explore.
 
 <div align="center">
 
-[![Visit openhikmah.com](https://img.shields.io/badge/▶_Try_it_now-openhikmah.com-1f8a4c?style=for-the-badge)](https://openhikmah.com)
+[![Visit openhikmah.com](https://img.shields.io/badge/Try_it_now-openhikmah.com-1f8a4c?style=for-the-badge)](https://openhikmah.com)
 
 </div>
 
-### ✨ What it does
+### What it does
 
-| | |
-|---|---|
-| 🕸️ **Canvas** | An infinite graph of verse nodes joined by AI-generated edges. Expand any verse by **Theme**, **Root Word**, or **Contrast** — click an edge to read the reasoning behind the connection. |
-| 🔍 **Search** | Direct reference lookup (`2:255`), full-text keyword search, and **semantic search** powered by verse embeddings. One click adds any verse to the canvas. |
-| 🧩 **Knowledge graph** | Connections are persisted and grow over time — the graph gets richer the more the community explores. |
-| 🔗 **Shareable canvases** | Every canvas state serialises to a single URL you can copy and share. |
-| 🔊 **Audio** | Play all verses on a canvas in Quran order with a single button. |
-| ✨ **99 Divine Names** | The complete Asmāʾ al-Ḥusnā — Arabic script, root morphology, a Maturidi taxonomy, a verse feed, and contemplative reflections. |
-| 🔖 **Bookmarks** | Save verses to your account; synced across devices via the Quran Foundation API. |
-| 🏆 **Social** | Daily engagement streaks, a friends leaderboard, and head-to-head challenges (24h / 48h / 7d). |
+| Feature | Description |
+|---------|-------------|
+| **Canvas** | An infinite graph of verse nodes joined by AI-generated edges. Expand any verse by **Theme**, **Root Word**, or **Contrast** — click an edge to read the reasoning behind the connection. |
+| **Search** | Direct reference lookup (`2:255`), full-text keyword search, and **semantic search** powered by verse embeddings. One click adds any verse to the canvas. |
+| **Knowledge graph** | Connections are persisted and grow over time — the graph gets richer the more the community explores. |
+| **Shareable canvases** | Every canvas state serialises to a single URL you can copy and share. |
+| **Audio** | Play all verses on a canvas in Quran order with a single button. |
+| **99 Divine Names** | The complete Asmāʾ al-Ḥusnā — Arabic script, root morphology, a Maturidi taxonomy, a verse feed, and contemplative reflections. |
+| **Bookmarks** | Save verses to your account; synced across devices via the Quran Foundation API. |
+| **Social** | Daily engagement streaks, a friends leaderboard, and head-to-head challenges (24h / 48h / 7d). |
 
 ---
 
-## 🕌 Theological grounding
+## Theological grounding
 
 Software that touches sacred text carries responsibility. Open Hikmah is built to a deliberate standard:
 
@@ -58,7 +58,7 @@ Software that touches sacred text carries responsibility. Open Hikmah is built t
 
 ---
 
-## 🛠️ Built with
+## Built with
 
 <div align="center">
 
@@ -95,14 +95,14 @@ Software that touches sacred text carries responsibility. Open Hikmah is built t
 
 ---
 
-## 🤝 Get involved
+## Get involved
 
 We welcome contributors — engineers, designers, and people with knowledge of the Islamic sciences alike.
 
-[![Contribute](https://img.shields.io/badge/📖_Contributing_Guide-blue?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/blob/main/CONTRIBUTING.md)
-[![Open an Issue](https://img.shields.io/badge/🐛_Open_an_Issue-red?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/issues)
-[![Discussions](https://img.shields.io/badge/💬_Discussions-purple?style=for-the-badge)](https://github.com/orgs/Nazm-AI/discussions)
-[![Security](https://img.shields.io/badge/🔒_Security_Policy-black?style=for-the-badge)](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md)
+[![Contributing Guide](https://img.shields.io/badge/Contributing_Guide-blue?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/blob/main/CONTRIBUTING.md)
+[![Open an Issue](https://img.shields.io/badge/Open_an_Issue-red?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/issues)
+[![Discussions](https://img.shields.io/badge/Discussions-7048e8?style=for-the-badge)](https://github.com/orgs/Nazm-AI/discussions)
+[![Security Policy](https://img.shields.io/badge/Security_Policy-181717?style=for-the-badge)](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md)
 
 ---
 
