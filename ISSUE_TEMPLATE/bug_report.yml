@@ -1,0 +1,98 @@
+name: 🐛 Bug Report
+description: Something is broken or behaving incorrectly
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report!
+
+        ⚠️ **Security issue?** Please do **not** report it here. Follow our [security policy](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md) instead.
+
+        Before filing, please [search existing issues](https://github.com/search?q=org%3ANazm-AI&type=issues) to avoid duplicates.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what is wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the behaviour?
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened? Include any error messages.
+    validations:
+      required: true
+
+  - type: input
+    id: verse-ref
+    attributes:
+      label: Triggering verse / input (if applicable)
+      description: For content issues, the exact verse reference or input that triggered the bug (e.g. `2:255`).
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Tell us where you saw this.
+      value: |
+        - Browser / OS:
+        - Runtime version (e.g. `node -v`):
+        - Branch / commit (or "deployed site"):
+        - Reproducible on the live site? (yes / no / not checked):
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots / console output
+      description: Paste any browser console errors, logs, or screenshots. (Code blocks are rendered automatically.)
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help — network tab, related issues, etc.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I have searched existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability (those are reported privately).
+          required: true
+        - label: I agree to follow this project's Code of Conduct.
+          required: true
