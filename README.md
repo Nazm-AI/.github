@@ -1,21 +1,28 @@
-# .github
+<div align="center">
 
-This is the **organization-level `.github` repository** for [Nazm-AI](https://github.com/Nazm-AI). It is not a product — it holds the org's public profile and the community-health files that GitHub applies as **defaults** across every Nazm-AI repository.
+# `.github`
 
-## What lives here
+**Nazm-AI's organization profile & shared community-health files.**
+
+[![Org Profile](https://img.shields.io/badge/Org_Profile-github.com/Nazm--AI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nazm-AI)
+[![Open Hikmah](https://img.shields.io/badge/Open_Hikmah-openhikmah.com-1f8a4c?style=for-the-badge&logo=safari&logoColor=white)](https://openhikmah.com)
+[![Discussions](https://img.shields.io/badge/Discussions-purple?style=for-the-badge&logo=github)](https://github.com/orgs/Nazm-AI/discussions)
+
+</div>
+
+---
+
+## 📂 Contents
 
 | Path | Purpose |
 |------|---------|
-| [`profile/README.md`](profile/README.md) | The public org landing page shown at [github.com/Nazm-AI](https://github.com/Nazm-AI). |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Default Code of Conduct for all repos. |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Default contribution guidelines. |
-| [`SECURITY.md`](SECURITY.md) | Default security & vulnerability-disclosure policy. |
-| [`SUPPORT.md`](SUPPORT.md) | Where to get help. |
-| [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | Default pull-request template. |
-| [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE) | Default issue forms (bug report, feature request). |
+| 🪪 [`profile/README.md`](profile/README.md) | The public org page shown at [github.com/Nazm-AI](https://github.com/Nazm-AI). |
+| 🤝 [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community standards. |
+| 📖 [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute. |
+| 🔒 [`SECURITY.md`](SECURITY.md) | Vulnerability-disclosure policy. |
+| 💬 [`SUPPORT.md`](SUPPORT.md) | Where to get help. |
+| 🔀 [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | Default PR template. |
+| 🐛 [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE) | Bug-report & feature-request forms. |
 
-## How GitHub uses it
-
-Any file here acts as a **fallback**: if a repository in the Nazm-AI org does not define its own `CONTRIBUTING.md` (or issue templates, etc.), GitHub serves the version from this repo instead. A repository's own files always take precedence — for example, [open-hikmah](https://github.com/Nazm-AI/open-hikmah) ships its own tailored templates, so those win there.
-
-To change what every repo inherits by default, edit the file here.
+> [!NOTE]
+> These files are **org-wide defaults**. A repository's own copy always wins — e.g. [open-hikmah](https://github.com/Nazm-AI/open-hikmah) ships its own tailored templates. Edit a file here to change what every other repo inherits.
