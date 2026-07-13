@@ -1,6 +1,6 @@
 # Security Policy
 
-Nazm-AI takes the security of its software seriously. This policy applies to every repository in the [Nazm-AI](https://github.com/Nazm-AI) organization that does not define its own `SECURITY.md`.
+OpenHikmah takes the security of its software seriously. This policy applies to every repository in the [OpenHikmah](https://github.com/OpenHikmah) organization that does not define its own `SECURITY.md`.
 
 ## Supported Versions
 
@@ -42,7 +42,7 @@ We follow a **90-day coordinated disclosure** model. If a fix cannot be shipped 
 
 ## Scope
 
-Because Nazm-AI projects integrate AI models, OAuth flows, and external Quran-data APIs, the following are typically **in scope**:
+Because OpenHikmah projects integrate AI models, OAuth flows, and external Quran-data APIs, the following are typically **in scope**:
 
 - Authentication or authorization bypass, including OAuth2 / PKCE flaws (CSRF, token leakage).
 - Injection vulnerabilities in API routes (SQL, command, prompt injection with security impact).
@@ -67,4 +67,4 @@ We will not pursue or support legal action against researchers who, in good fait
 - Only interact with accounts they own or have explicit permission to test.
 - Give us reasonable time to remediate before any disclosure.
 
-Thank you for helping keep Nazm-AI and its users safe.
+Thank you for helping keep OpenHikmah and its users safe.

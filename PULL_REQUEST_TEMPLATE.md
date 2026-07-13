@@ -1,5 +1,5 @@
 <!--
-  Thanks for contributing to a Nazm-AI project!
+  Thanks for contributing to a OpenHikmah project!
   Please fill in each section. Delete the HTML comments as you go.
   If this repository has its own PR template, that one takes precedence.
 -->

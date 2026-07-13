@@ -1,10 +1,10 @@
 # Code of Conduct
 
-This Code of Conduct applies to every repository and community space in the [Nazm-AI](https://github.com/Nazm-AI) organization, unless a repository defines its own.
+This Code of Conduct applies to every repository and community space in the [OpenHikmah](https://github.com/OpenHikmah) organization, unless a repository defines its own.
 
 ## Our Pledge
 
-We as members, contributors, and leaders pledge to make participation in Nazm-AI projects a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, colour, religion, or sexual identity and orientation.
+We as members, contributors, and leaders pledge to make participation in OpenHikmah projects a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, colour, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
@@ -31,7 +31,7 @@ We pledge to act and interact in ways that contribute to an open, welcoming, div
 
 ## Theological Sensitivity
 
-Nazm-AI builds software that engages directly with Quranic text and Islamic theological scholarship. Contributors are expected to:
+OpenHikmah builds software that engages directly with Quranic text and Islamic theological scholarship. Contributors are expected to:
 
 - Treat Quranic verses and hadith with respect, even in technical contexts (test fixtures, mock data)
 - Attribute theological positions accurately — do not conflate Maturidi, Ash'ari, or other schools without care
@@ -50,7 +50,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported **privately to the Nazm-AI organization owners and maintainers** — reach out to a maintainer directly through GitHub. All complaints will be reviewed and investigated promptly and fairly. All community leaders are obligated to respect the privacy and security of the reporter.
+Instances of abusive, harassing, or otherwise unacceptable behaviour may be reported **privately to the OpenHikmah organization owners and maintainers** — reach out to a maintainer directly through GitHub. All complaints will be reviewed and investigated promptly and fairly. All community leaders are obligated to respect the privacy and security of the reporter.
 
 ## Enforcement Guidelines
 

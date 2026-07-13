@@ -1,8 +1,8 @@
-# Contributing to Nazm-AI
+# Contributing to OpenHikmah
 
-Thank you for your interest in contributing! These are the **default contribution guidelines** for the [Nazm-AI](https://github.com/Nazm-AI) organization. Individual repositories may provide their own `CONTRIBUTING.md` with project-specific details — when they do, that file takes precedence. Always read a repository's own guide first (for example, [open-hikmah's](https://github.com/Nazm-AI/open-hikmah/blob/main/CONTRIBUTING.md)).
+Thank you for your interest in contributing! These are the **default contribution guidelines** for the [OpenHikmah](https://github.com/OpenHikmah) organization. Individual repositories may provide their own `CONTRIBUTING.md` with project-specific details — when they do, that file takes precedence. Always read a repository's own guide first (for example, [open-hikmah's](https://github.com/OpenHikmah/openhikmah-web/blob/main/CONTRIBUTING.md)).
 
-Nazm-AI builds tools that engage directly with the Qur'an and the Islamic scholarly tradition. Contributions touch both code and sacred content, so please read this guide fully before opening a pull request.
+OpenHikmah builds tools that engage directly with the Qur'an and the Islamic scholarly tradition. Contributions touch both code and sacred content, so please read this guide fully before opening a pull request.
 
 ## Table of Contents
 
@@ -24,7 +24,7 @@ You don't have to write code to help:
 - **Documentation** — clarify setup steps, fix typos, improve examples.
 - **Design & UX** — flag confusing flows, propose improvements.
 - **Theological review** — if you have knowledge of the Islamic sciences, help us verify that AI-generated content and divine-name data stay faithful to the tradition.
-- **Triage** — reproduce bugs, confirm reports, and help others in [Discussions](https://github.com/orgs/Nazm-AI/discussions).
+- **Triage** — reproduce bugs, confirm reports, and help others in [Discussions](https://github.com/orgs/OpenHikmah/discussions).
 
 ---
 
@@ -67,7 +67,7 @@ Common types: `feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `ci`.
 
 ## Code Style
 
-These defaults reflect how Nazm-AI projects are written; a repository may tighten or extend them.
+These defaults reflect how OpenHikmah projects are written; a repository may tighten or extend them.
 
 - **TypeScript strict mode** — avoid `any`; never use `ts-ignore` without a comment explaining why.
 - **Comment the *why*, not the *what*** — only where a constraint, an external-API quirk, or a security invariant is non-obvious.
@@ -79,7 +79,7 @@ These defaults reflect how Nazm-AI projects are written; a repository may tighte
 
 ## Theological Standards
 
-This is what sets Nazm-AI contributions apart. All AI prompts, divine-name descriptions, verse connections, and any content that frames or interprets the Qur'an must:
+This is what sets OpenHikmah contributions apart. All AI prompts, divine-name descriptions, verse connections, and any content that frames or interprets the Qur'an must:
 
 1. **Stay within the Maturidi / Hanafi tradition** — the theological framework of these projects. Don't introduce positions specific to another school without noting the difference, and never conflate schools.
 
@@ -111,6 +111,6 @@ If a change affects theology or content framing, **say so explicitly in your pul
 
 - **Bugs** and **feature requests** — use the issue templates in the relevant repository.
 - **Security vulnerabilities** — do **not** open a public issue. Follow the [security policy](SECURITY.md).
-- **General questions** — start a thread in [Discussions](https://github.com/orgs/Nazm-AI/discussions).
+- **General questions** — start a thread in [Discussions](https://github.com/orgs/OpenHikmah/discussions).
 
 By contributing, you agree that your contributions will be licensed under the same license as the repository you are contributing to. You also agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md).
