@@ -1,22 +1,22 @@
 <div align="center">
 
-# Nazm-AI
+# OpenHikmah
 
 ### Open-source AI tools for Quranic study — revealing the Book's inner coherence.
 
 <br/>
 
 [![Open Hikmah — Live](https://img.shields.io/badge/Open_Hikmah-openhikmah.com-1f8a4c?style=for-the-badge&logo=safari&logoColor=white)](https://openhikmah.com)
-[![CI](https://img.shields.io/github/actions/workflow/status/Nazm-AI/open-hikmah/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/Nazm-AI/open-hikmah/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/Nazm-AI/open-hikmah?style=for-the-badge&logo=github&logoColor=white&color=383838)](https://github.com/Nazm-AI/open-hikmah/stargazers)
+[![CI](https://img.shields.io/github/actions/workflow/status/OpenHikmah/openhikmah-web/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/OpenHikmah/openhikmah-web/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://github.com/OpenHikmah/openhikmah-web/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/OpenHikmah/openhikmah-web?style=for-the-badge&logo=github&logoColor=white&color=383838)](https://github.com/OpenHikmah/openhikmah-web/stargazers)
 
 <br/>
 
 In the classical Quranic sciences, *naẓm* (نَظْم) is the study of **coherence** — how verses, words, and themes are ordered into a single interconnected whole.
-**Nazm-AI builds software that makes that coherence visible, using AI to surface the connections scholars have always known were there.**
+**OpenHikmah builds software that makes that coherence visible, using AI to surface the connections scholars have always known were there.**
 
-[**Explore the app**](https://openhikmah.com) &nbsp;•&nbsp; [**Browse the code**](https://github.com/Nazm-AI/open-hikmah) &nbsp;•&nbsp; [**Join the discussion**](https://github.com/orgs/Nazm-AI/discussions)
+[**Explore the app**](https://openhikmah.com) &nbsp;•&nbsp; [**Browse the code**](https://github.com/OpenHikmah/openhikmah-web) &nbsp;•&nbsp; [**Join the discussion**](https://github.com/orgs/OpenHikmah/discussions)
 
 </div>
 
@@ -99,10 +99,10 @@ Software that touches sacred text carries responsibility. Open Hikmah is built t
 
 We welcome contributors — engineers, designers, and people with knowledge of the Islamic sciences alike.
 
-[![Contributing Guide](https://img.shields.io/badge/Contributing_Guide-blue?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/blob/main/CONTRIBUTING.md)
-[![Open an Issue](https://img.shields.io/badge/Open_an_Issue-red?style=for-the-badge)](https://github.com/Nazm-AI/open-hikmah/issues)
-[![Discussions](https://img.shields.io/badge/Discussions-7048e8?style=for-the-badge)](https://github.com/orgs/Nazm-AI/discussions)
-[![Security Policy](https://img.shields.io/badge/Security_Policy-181717?style=for-the-badge)](https://github.com/Nazm-AI/.github/blob/main/SECURITY.md)
+[![Contributing Guide](https://img.shields.io/badge/Contributing_Guide-blue?style=for-the-badge)](https://github.com/OpenHikmah/openhikmah-web/blob/main/CONTRIBUTING.md)
+[![Open an Issue](https://img.shields.io/badge/Open_an_Issue-red?style=for-the-badge)](https://github.com/OpenHikmah/openhikmah-web/issues)
+[![Discussions](https://img.shields.io/badge/Discussions-7048e8?style=for-the-badge)](https://github.com/orgs/OpenHikmah/discussions)
+[![Security Policy](https://img.shields.io/badge/Security_Policy-181717?style=for-the-badge)](https://github.com/OpenHikmah/.github/blob/main/SECURITY.md)
 
 ---
 
@@ -111,6 +111,6 @@ We welcome contributors — engineers, designers, and people with knowledge of t
 *"We have made it easy to learn lessons from the Quran: will anyone take heed?"*
 **— Qur'an 54:17** (trans. Abdel Haleem)
 
-<sub>Built with care by the Nazm-AI community.</sub>
+<sub>Built with care by the OpenHikmah community.</sub>
 
 </div>

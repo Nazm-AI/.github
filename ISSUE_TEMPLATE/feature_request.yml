@@ -6,9 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Nazm-AI! Please describe your idea clearly.
+        Thanks for helping improve OpenHikmah! Please describe your idea clearly.
 
-        Before filing, please [search existing issues and discussions](https://github.com/search?q=org%3ANazm-AI&type=issues) — your idea may already be under way.
+        Before filing, please [search existing issues and discussions](https://github.com/search?q=org%3AOpenHikmah&type=issues) — your idea may already be under way.
 
   - type: textarea
     id: description
